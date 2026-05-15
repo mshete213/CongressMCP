@@ -1,0 +1,9 @@
+CongressMCP is a MCP server wrapping publicly accessed API endpoints from https://api.congress.gov/#/bill/get_bill 
+to enable fast agentic lookup of congressional information, including but not limited to 
+    - Voting records 
+    - Current Bills
+    - Communication
+    - Committee records
+    - Member information
+
+
